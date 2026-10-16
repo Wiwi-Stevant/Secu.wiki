@@ -14,3 +14,10 @@ des photos de moi sont présente
 
 ### sherlock
 <img width="1718" height="987" alt="image" src="https://github.com/user-attachments/assets/ce32f9fe-8c9f-4fae-94d0-30c12d593cf9" />
+
+### CTF : 
+<img width="1687" height="1087" alt="image" src="https://github.com/user-attachments/assets/a6de5acd-0fda-4b2d-90fc-efbeb3298a94" />
+j'ai mis l'image dans dans le bloque note pour découvrir le flags
+
+<img width="1917" height="900" alt="image" src="https://github.com/user-attachments/assets/4b9c0373-e20d-4b4a-ba87-8a88ea92e3c3" />
+j'ai regarder dans le html pour découvrir un flag
