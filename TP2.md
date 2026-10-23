@@ -6,13 +6,13 @@ pour le premier nmap avec le .21, on y trouve plusieurs ip comme la :
 - 172.21.0.10
 - 172.21.0.11
 - 172.21.0.13
-- 172.21.0.14
+- 172.21.0.14  
 et l'adresse du gateway 172.21.0.1
 
 et pour le deuxieme 
 - 172.22.0.12
 - 172.22.0.13
-- 172.22.0.14
+- 172.22.0.14  
 et l'adresse du gateway 172.22.0.1
 
 <img width="955" height="530" alt="image" src="https://github.com/user-attachments/assets/210bbdbd-9a1b-4e36-954f-376d21a3ce50" />
