@@ -24,3 +24,6 @@ avec le -c, nous pouvons executer des commande et donc trouver les fichier.
 
 <img width="822" height="202" alt="image" src="https://github.com/user-attachments/assets/497aa610-46b2-4b43-bac1-40dba2573cf9" />  
 ici nous avons réussi a se connecter a la DB
+
+<img width="1845" height="527" alt="image" src="https://github.com/user-attachments/assets/0d0b4920-0101-43fa-9947-67eef2d25d76" />
+
