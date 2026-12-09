@@ -12,5 +12,7 @@ on vois que la machine 172 spam les requete tcp vers touts les ports de la machi
 
 on peux aussi voir qu'entre la premiere et la derniere requete, 23 seconde sont passer et sur se laps de temps, 1003 requete tcp sont envoyer sur des port différent
 
-<img width="1610" height="422" alt="image" src="https://github.com/user-attachments/assets/01faaaa3-a6a8-48fa-b778-3b9dd2af8eb0" />
+<img width="1610" height="422" alt="image" src="https://github.com/user-attachments/assets/01faaaa3-a6a8-48fa-b778-3b9dd2af8eb0" />  
+quand la cible repond, cela veut dire que le port est ouvert et disponible en tcp. c'est donc des potentiel porte d'entrer pour des attaque.
 
+ce genre d'attaque rentre dans les categorie discover et reconnessance. le but est de conprendre quel port est accessible.
